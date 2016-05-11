@@ -1,0 +1,3 @@
+Welcome to the freetong_mobile_server wiki!
+First of all thank you very much attention to our project,FreetongMobile is an open platform for C2C （Consumer-to-consumer）,at the end is buyer and the other is seller.Different from taobao or ebay transaction type platform, the platform is more like a community of C2C.
+So the platform are do something for the integration of  trading as well as the social aspects.
